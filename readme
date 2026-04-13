@@ -1,0 +1,11 @@
+# how to create a rock, paper, scissor game using ux-i
+
+1. Get the computer choice
+2. Get the humanPlayer choice
+3. Create a variable that record players score
+4. Create a function that set a condition to play or count score
+5. Create a function to play the game for 5 rounds and announce the winner.
+
+*In-detail
+1.Create a function that let the computer choose between rock, paper, scissor using Math.random()
+2.
